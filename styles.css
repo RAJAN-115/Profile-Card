@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+}
+
+.card {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.highlight {
+  color: green;
+  font-weight: bold;
+}
+
+.skills {
+  margin-top: 20px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-left: 4px solid #4CAF50;
+}
